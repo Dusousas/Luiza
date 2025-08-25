@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --font-Jost:"Jost", sans-serif;
+
+  --color-OrangeP: #DB7106;
+  --color-GreenP: #47440F;
+  --color-GrayP:#262626;
+  --color-BlueP: #246BCE;
+}
+
+
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Inter", sans-serif;
+  overflow-x: hidden;
+}
+
+.maxW{
+  max-width: 1620px;
+  padding: 0 2%;
+  margin: 0 auto;
+}
+
+/* Backgrounds */
+.bgMain{
+  background-image: url('/bg/bgMain.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.bgWhy{
+  background-image: url('/bg/h2_img3.jpg');
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
